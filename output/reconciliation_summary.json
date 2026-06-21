@@ -1,0 +1,46 @@
+{
+  "total_input_records": 26,
+  "by_bureau_input_counts": {
+    "CreditScope": 9,
+    "ScoreSecure": 9,
+    "NationalBureauX": 8
+  },
+  "unified_applicants": 15,
+  "matched_multi_bureau": 9,
+  "single_source_only": 6,
+  "fuzzy_matched_via_name_dob": 1,
+  "exact_pan_matches": 8,
+  "applicants_with_field_conflicts": 0,
+  "applicants_missing_score": 0,
+  "applicants_missing_dob": 1,
+  "applicants_missing_phone": 0,
+  "avg_completeness_pct": 95.5,
+  "parse_issues": [
+    {
+      "bureau": "CreditScope",
+      "type": "duplicate_row",
+      "detail": "PAN EFZPS7890L appears more than once; row 5 supersedes earlier row 4"
+    },
+    {
+      "bureau": "CreditScope",
+      "type": "invalid_pan_format",
+      "detail": "row 9: PAN 'IJZPJ999' does not match standard PAN format"
+    },
+    {
+      "bureau": "ScoreSecure",
+      "type": "null_score",
+      "detail": "record 4 (PAN GHZPR6789N): credit_score is null (thin file)"
+    },
+    {
+      "bureau": "ScoreSecure",
+      "type": "missing_dob",
+      "detail": "record 6 (PAN KLZPB2345R): no date_of_birth furnished"
+    },
+    {
+      "bureau": "NationalBureauX",
+      "type": "missing_phone",
+      "detail": "record 4 (PAN IJZPJ4567P): Telephone blank or unusable"
+    }
+  ],
+  "parse_issue_count": 5
+}

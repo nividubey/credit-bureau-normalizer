@@ -1,0 +1,1222 @@
+[
+  {
+    "applicant_id": "APP0001",
+    "pan": "ABCPL1234F",
+    "name": "Rohan Mehta",
+    "dob": "1990-05-12",
+    "gender": "M",
+    "phone": "9876543210",
+    "match_confidence": "exact_pan",
+    "bureaus_present": [
+      "CreditScope",
+      "NationalBureauX",
+      "ScoreSecure"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "CreditScope",
+        "bureau_record_id": "creditscope_row_0",
+        "pan_raw": "ABCPL1234F",
+        "pan": "ABCPL1234F",
+        "pan_valid_format": true,
+        "name": "Rohan Mehta",
+        "dob": "1990-05-12",
+        "phone": "9876543210",
+        "gender": "M",
+        "score_raw": 742.0,
+        "score_scale_min": 300,
+        "score_scale_max": 900,
+        "score_normalized": 73.67,
+        "num_accounts": 2,
+        "total_outstanding": 185000.0,
+        "enquiries_recent": 1,
+        "report_date": "2026-06-01",
+        "raw_payload": {
+          "PAN": "ABCPL1234F",
+          "FullName": "Rohan Mehta",
+          "DOB": "12-05-1990",
+          "MobileNo": "9876543210",
+          "Gender": "M",
+          "Score": "742",
+          "NumActiveLoans": "2",
+          "TotalOutstandingINR": "185000",
+          "ReportDate": "01-06-2026",
+          "Enquiries90Days": "1"
+        }
+      },
+      {
+        "source_bureau": "ScoreSecure",
+        "bureau_record_id": "scoresecure_rec_0",
+        "pan_raw": "ABCPL1234F",
+        "pan": "ABCPL1234F",
+        "pan_valid_format": true,
+        "name": "Rohan Mehta",
+        "dob": "1990-05-12",
+        "phone": "9876543210",
+        "gender": "M",
+        "score_raw": 821,
+        "score_scale_min": 1,
+        "score_scale_max": 999,
+        "score_normalized": 82.16,
+        "num_accounts": 2,
+        "total_outstanding": 179500,
+        "enquiries_recent": null,
+        "report_date": "2026-06-02",
+        "raw_payload": {
+          "customer": {
+            "pan_number": "ABCPL1234F",
+            "name": {
+              "first": "Rohan",
+              "last": "Mehta"
+            },
+            "date_of_birth": "1990-05-12",
+            "contact": {
+              "phone": "+91-98765-43210"
+            },
+            "gender_code": "M"
+          },
+          "credit_info": {
+            "credit_score": 821,
+            "score_band": "EXCELLENT",
+            "active_tradelines": 2,
+            "outstanding_balance": 179500,
+            "last_updated": "2026-06-02"
+          }
+        }
+      },
+      {
+        "source_bureau": "NationalBureauX",
+        "bureau_record_id": "nbx_record_0",
+        "pan_raw": "abcpl1234f",
+        "pan": "ABCPL1234F",
+        "pan_valid_format": true,
+        "name": "Rohan Mehta",
+        "dob": "1990-05-12",
+        "phone": "9876543210",
+        "gender": null,
+        "score_raw": 715.0,
+        "score_scale_min": 280,
+        "score_scale_max": 850,
+        "score_normalized": 76.32,
+        "num_accounts": 2,
+        "total_outstanding": 181000.0,
+        "enquiries_recent": 1,
+        "report_date": null,
+        "raw_payload": {
+          "TaxID": "abcpl1234f",
+          "Name": "Rohan Mehta",
+          "DateOfBirth": "05/12/1990",
+          "Telephone": "(91) 98765-43210",
+          "RiskScore": "715",
+          "AccountsCount": "2",
+          "TotalDebt": "181000",
+          "InquiryCount6M": "1"
+        }
+      }
+    ],
+    "composite_score_0_100": 77.38,
+    "score_count": 3,
+    "total_accounts": 2,
+    "total_outstanding": 185000.0,
+    "total_enquiries_recent": 1,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0002",
+    "pan": "BFXPK5678H",
+    "name": "Sneha Kulkarni",
+    "dob": "1988-11-23",
+    "gender": "F",
+    "phone": "9823456712",
+    "match_confidence": "exact_pan",
+    "bureaus_present": [
+      "CreditScope",
+      "ScoreSecure"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "CreditScope",
+        "bureau_record_id": "creditscope_row_1",
+        "pan_raw": "BFXPK5678H",
+        "pan": "BFXPK5678H",
+        "pan_valid_format": true,
+        "name": "Sneha Kulkarni",
+        "dob": "1988-11-23",
+        "phone": "9823456712",
+        "gender": "F",
+        "score_raw": 810.0,
+        "score_scale_min": 300,
+        "score_scale_max": 900,
+        "score_normalized": 85.0,
+        "num_accounts": 1,
+        "total_outstanding": 42000.0,
+        "enquiries_recent": 0,
+        "report_date": "2026-06-01",
+        "raw_payload": {
+          "PAN": "BFXPK5678H",
+          "FullName": "Sneha Kulkarni",
+          "DOB": "23-11-1988",
+          "MobileNo": "9823456712",
+          "Gender": "F",
+          "Score": "810",
+          "NumActiveLoans": "1",
+          "TotalOutstandingINR": "42000",
+          "ReportDate": "01-06-2026",
+          "Enquiries90Days": "0"
+        }
+      },
+      {
+        "source_bureau": "ScoreSecure",
+        "bureau_record_id": "scoresecure_rec_1",
+        "pan_raw": "BFXPK5678H",
+        "pan": "BFXPK5678H",
+        "pan_valid_format": true,
+        "name": "Sneha Kulkarni",
+        "dob": "1988-11-23",
+        "phone": "9823456712",
+        "gender": "F",
+        "score_raw": 905,
+        "score_scale_min": 1,
+        "score_scale_max": 999,
+        "score_normalized": 90.58,
+        "num_accounts": 1,
+        "total_outstanding": 41000,
+        "enquiries_recent": null,
+        "report_date": "2026-06-02",
+        "raw_payload": {
+          "customer": {
+            "pan_number": "BFXPK5678H",
+            "name": {
+              "first": "Sneha",
+              "last": "Kulkarni"
+            },
+            "date_of_birth": "1988-11-23",
+            "contact": {
+              "phone": "+91-98234-56712"
+            },
+            "gender_code": "F"
+          },
+          "credit_info": {
+            "credit_score": 905,
+            "score_band": "EXCELLENT",
+            "active_tradelines": 1,
+            "outstanding_balance": 41000,
+            "last_updated": "2026-06-02"
+          }
+        }
+      }
+    ],
+    "composite_score_0_100": 87.79,
+    "score_count": 2,
+    "total_accounts": 1,
+    "total_outstanding": 42000.0,
+    "total_enquiries_recent": 0,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0003",
+    "pan": "CDZPV9012J",
+    "name": "Arjun Verma",
+    "dob": "1995-02-15",
+    "gender": "M",
+    "phone": "9988776655",
+    "match_confidence": "exact_pan",
+    "bureaus_present": [
+      "CreditScope",
+      "NationalBureauX"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "CreditScope",
+        "bureau_record_id": "creditscope_row_2",
+        "pan_raw": "CDZPV9012J",
+        "pan": "CDZPV9012J",
+        "pan_valid_format": true,
+        "name": "Arjun Verma",
+        "dob": "1995-02-15",
+        "phone": "9988776655",
+        "gender": "M",
+        "score_raw": 655.0,
+        "score_scale_min": 300,
+        "score_scale_max": 900,
+        "score_normalized": 59.17,
+        "num_accounts": 3,
+        "total_outstanding": 510000.0,
+        "enquiries_recent": 3,
+        "report_date": "2026-06-01",
+        "raw_payload": {
+          "PAN": "CDZPV9012J",
+          "FullName": "Arjun Verma",
+          "DOB": "15-02-1995",
+          "MobileNo": "9988776655",
+          "Gender": "M",
+          "Score": "655",
+          "NumActiveLoans": "3",
+          "TotalOutstandingINR": "510000",
+          "ReportDate": "01-06-2026",
+          "Enquiries90Days": "3"
+        }
+      },
+      {
+        "source_bureau": "NationalBureauX",
+        "bureau_record_id": "nbx_record_1",
+        "pan_raw": "cdzpv9012j",
+        "pan": "CDZPV9012J",
+        "pan_valid_format": true,
+        "name": "Arjun Verma",
+        "dob": "1995-02-15",
+        "phone": "9988776655",
+        "gender": null,
+        "score_raw": 600.0,
+        "score_scale_min": 280,
+        "score_scale_max": 850,
+        "score_normalized": 56.14,
+        "num_accounts": 3,
+        "total_outstanding": 505000.0,
+        "enquiries_recent": 3,
+        "report_date": null,
+        "raw_payload": {
+          "TaxID": "cdzpv9012j",
+          "Name": "Arjun Verma",
+          "DateOfBirth": "02/15/1995",
+          "Telephone": "(91) 99887-76655",
+          "RiskScore": "600",
+          "AccountsCount": "3",
+          "TotalDebt": "505000",
+          "InquiryCount6M": "3"
+        }
+      }
+    ],
+    "composite_score_0_100": 57.66,
+    "score_count": 2,
+    "total_accounts": 3,
+    "total_outstanding": 510000.0,
+    "total_enquiries_recent": 3,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0004",
+    "pan": "DEZPN3456K",
+    "name": "Priya Nair",
+    "dob": "1992-07-30",
+    "gender": "F",
+    "phone": "9000011122",
+    "match_confidence": "exact_pan",
+    "bureaus_present": [
+      "CreditScope",
+      "ScoreSecure"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "CreditScope",
+        "bureau_record_id": "creditscope_row_3",
+        "pan_raw": "DEZPN3456K",
+        "pan": "DEZPN3456K",
+        "pan_valid_format": true,
+        "name": "Priya Nair",
+        "dob": "1992-07-30",
+        "phone": "9000011122",
+        "gender": "F",
+        "score_raw": 698.0,
+        "score_scale_min": 300,
+        "score_scale_max": 900,
+        "score_normalized": 66.33,
+        "num_accounts": 2,
+        "total_outstanding": 97000.0,
+        "enquiries_recent": 1,
+        "report_date": "2026-06-01",
+        "raw_payload": {
+          "PAN": "DEZPN3456K",
+          "FullName": "Priya Nair",
+          "DOB": "30-07-1992",
+          "MobileNo": "9000011122",
+          "Gender": "F",
+          "Score": "698",
+          "NumActiveLoans": "2",
+          "TotalOutstandingINR": "97000",
+          "ReportDate": "01-06-2026",
+          "Enquiries90Days": "1"
+        }
+      },
+      {
+        "source_bureau": "ScoreSecure",
+        "bureau_record_id": "scoresecure_rec_2",
+        "pan_raw": "DEZPN3456K",
+        "pan": "DEZPN3456K",
+        "pan_valid_format": true,
+        "name": "Priya Nair",
+        "dob": "1992-07-30",
+        "phone": "9000011122",
+        "gender": "F",
+        "score_raw": 760,
+        "score_scale_min": 1,
+        "score_scale_max": 999,
+        "score_normalized": 76.05,
+        "num_accounts": 2,
+        "total_outstanding": 99500,
+        "enquiries_recent": null,
+        "report_date": "2026-06-02",
+        "raw_payload": {
+          "customer": {
+            "pan_number": "DEZPN3456K",
+            "name": {
+              "first": "Priya",
+              "last": "Nair"
+            },
+            "date_of_birth": "1992-07-30",
+            "contact": {
+              "phone": "+91-90000-11122"
+            },
+            "gender_code": "F"
+          },
+          "credit_info": {
+            "credit_score": 760,
+            "score_band": "GOOD",
+            "active_tradelines": 2,
+            "outstanding_balance": 99500,
+            "last_updated": "2026-06-02"
+          }
+        }
+      }
+    ],
+    "composite_score_0_100": 71.19,
+    "score_count": 2,
+    "total_accounts": 2,
+    "total_outstanding": 99500,
+    "total_enquiries_recent": 1,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0005",
+    "pan": "EFZPS7890L",
+    "name": "Karan Singh",
+    "dob": "1985-01-09",
+    "gender": "M",
+    "phone": "9112233445",
+    "match_confidence": "exact_pan",
+    "bureaus_present": [
+      "CreditScope",
+      "NationalBureauX"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "CreditScope",
+        "bureau_record_id": "creditscope_row_5",
+        "pan_raw": "EFZPS7890L",
+        "pan": "EFZPS7890L",
+        "pan_valid_format": true,
+        "name": "Karan Singh",
+        "dob": "1985-01-09",
+        "phone": "9112233445",
+        "gender": "M",
+        "score_raw": 588.0,
+        "score_scale_min": 300,
+        "score_scale_max": 900,
+        "score_normalized": 48.0,
+        "num_accounts": 4,
+        "total_outstanding": 720000.0,
+        "enquiries_recent": 5,
+        "report_date": "2026-06-01",
+        "raw_payload": {
+          "PAN": "EFZPS7890L",
+          "FullName": "Karan Singh",
+          "DOB": "09-01-1985",
+          "MobileNo": "9112233445",
+          "Gender": "M",
+          "Score": "588",
+          "NumActiveLoans": "4",
+          "TotalOutstandingINR": "720000",
+          "ReportDate": "01-06-2026",
+          "Enquiries90Days": "5"
+        }
+      },
+      {
+        "source_bureau": "NationalBureauX",
+        "bureau_record_id": "nbx_record_2",
+        "pan_raw": "efzps7890l",
+        "pan": "EFZPS7890L",
+        "pan_valid_format": true,
+        "name": "Karan Singh",
+        "dob": "1985-01-09",
+        "phone": "9112233445",
+        "gender": null,
+        "score_raw": 560.0,
+        "score_scale_min": 280,
+        "score_scale_max": 850,
+        "score_normalized": 49.12,
+        "num_accounts": 4,
+        "total_outstanding": 715000.0,
+        "enquiries_recent": 5,
+        "report_date": null,
+        "raw_payload": {
+          "TaxID": "efzps7890l",
+          "Name": "Karan Singh",
+          "DateOfBirth": "01/09/1985",
+          "Telephone": "(91) 91122-33445",
+          "RiskScore": "560",
+          "AccountsCount": "4",
+          "TotalDebt": "715000",
+          "InquiryCount6M": "5"
+        }
+      }
+    ],
+    "composite_score_0_100": 48.56,
+    "score_count": 2,
+    "total_accounts": 4,
+    "total_outstanding": 720000.0,
+    "total_enquiries_recent": 5,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0006",
+    "pan": "FGZPI2345M",
+    "name": "Meera Iyer",
+    "dob": "1998-09-18",
+    "gender": "F",
+    "phone": "9871122334",
+    "match_confidence": "exact_pan",
+    "bureaus_present": [
+      "CreditScope",
+      "NationalBureauX",
+      "ScoreSecure"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "CreditScope",
+        "bureau_record_id": "creditscope_row_6",
+        "pan_raw": "FGZPI2345M",
+        "pan": "FGZPI2345M",
+        "pan_valid_format": true,
+        "name": "Meera Iyer",
+        "dob": "1998-09-18",
+        "phone": "9871122334",
+        "gender": "F",
+        "score_raw": 760.0,
+        "score_scale_min": 300,
+        "score_scale_max": 900,
+        "score_normalized": 76.67,
+        "num_accounts": 1,
+        "total_outstanding": 15000.0,
+        "enquiries_recent": 0,
+        "report_date": "2026-06-01",
+        "raw_payload": {
+          "PAN": "FGZPI2345M",
+          "FullName": "Meera Iyer",
+          "DOB": "18-09-1998",
+          "MobileNo": "9871122334",
+          "Gender": "F",
+          "Score": "760",
+          "NumActiveLoans": "1",
+          "TotalOutstandingINR": "15000",
+          "ReportDate": "01-06-2026",
+          "Enquiries90Days": "0"
+        }
+      },
+      {
+        "source_bureau": "ScoreSecure",
+        "bureau_record_id": "scoresecure_rec_3",
+        "pan_raw": "FGZPI2345M",
+        "pan": "FGZPI2345M",
+        "pan_valid_format": true,
+        "name": "Meera Iyer",
+        "dob": "1998-09-18",
+        "phone": "9871122334",
+        "gender": "F",
+        "score_raw": 850,
+        "score_scale_min": 1,
+        "score_scale_max": 999,
+        "score_normalized": 85.07,
+        "num_accounts": 1,
+        "total_outstanding": 14200,
+        "enquiries_recent": null,
+        "report_date": "2026-06-02",
+        "raw_payload": {
+          "customer": {
+            "pan_number": "FGZPI2345M",
+            "name": {
+              "first": "Meera",
+              "last": "Iyer"
+            },
+            "date_of_birth": "1998-09-18",
+            "contact": {
+              "phone": "+91-98711-22334"
+            },
+            "gender_code": "F"
+          },
+          "credit_info": {
+            "credit_score": 850,
+            "score_band": "EXCELLENT",
+            "active_tradelines": 1,
+            "outstanding_balance": 14200,
+            "last_updated": "2026-06-02"
+          }
+        }
+      },
+      {
+        "source_bureau": "NationalBureauX",
+        "bureau_record_id": "nbx_record_3",
+        "pan_raw": "fgzpi2345m",
+        "pan": "FGZPI2345M",
+        "pan_valid_format": true,
+        "name": "Meera Iyer",
+        "dob": "1998-09-18",
+        "phone": "9871122334",
+        "gender": null,
+        "score_raw": 740.0,
+        "score_scale_min": 280,
+        "score_scale_max": 850,
+        "score_normalized": 80.7,
+        "num_accounts": 1,
+        "total_outstanding": 14000.0,
+        "enquiries_recent": 0,
+        "report_date": null,
+        "raw_payload": {
+          "TaxID": "fgzpi2345m",
+          "Name": "Meera Iyer",
+          "DateOfBirth": "09/18/1998",
+          "Telephone": "(91) 98711-22334",
+          "RiskScore": "740",
+          "AccountsCount": "1",
+          "TotalDebt": "14000",
+          "InquiryCount6M": "0"
+        }
+      }
+    ],
+    "composite_score_0_100": 80.81,
+    "score_count": 3,
+    "total_accounts": 1,
+    "total_outstanding": 15000.0,
+    "total_enquiries_recent": 0,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0007",
+    "pan": "GHZPR6789N",
+    "name": "Aditya Rao",
+    "dob": "1991-12-02",
+    "gender": "M",
+    "phone": "9223344556",
+    "match_confidence": "exact_pan",
+    "bureaus_present": [
+      "CreditScope",
+      "ScoreSecure"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "CreditScope",
+        "bureau_record_id": "creditscope_row_7",
+        "pan_raw": "GHZPR6789N",
+        "pan": "GHZPR6789N",
+        "pan_valid_format": true,
+        "name": "Aditya Rao",
+        "dob": "1991-12-02",
+        "phone": "9223344556",
+        "gender": "M",
+        "score_raw": 615.0,
+        "score_scale_min": 300,
+        "score_scale_max": 900,
+        "score_normalized": 52.5,
+        "num_accounts": 2,
+        "total_outstanding": 330000.0,
+        "enquiries_recent": 2,
+        "report_date": "2026-06-01",
+        "raw_payload": {
+          "PAN": "GHZPR6789N",
+          "FullName": "Aditya Rao",
+          "DOB": "02-12-1991",
+          "MobileNo": "9223344556",
+          "Gender": "M",
+          "Score": "615",
+          "NumActiveLoans": "2",
+          "TotalOutstandingINR": "330000",
+          "ReportDate": "01-06-2026",
+          "Enquiries90Days": "2"
+        }
+      },
+      {
+        "source_bureau": "ScoreSecure",
+        "bureau_record_id": "scoresecure_rec_4",
+        "pan_raw": "GHZPR6789N",
+        "pan": "GHZPR6789N",
+        "pan_valid_format": true,
+        "name": "Aditya Rao",
+        "dob": "1991-12-02",
+        "phone": "9223344556",
+        "gender": "M",
+        "score_raw": null,
+        "score_scale_min": 1,
+        "score_scale_max": 999,
+        "score_normalized": null,
+        "num_accounts": 2,
+        "total_outstanding": 280000,
+        "enquiries_recent": null,
+        "report_date": "2026-06-02",
+        "raw_payload": {
+          "customer": {
+            "pan_number": "GHZPR6789N",
+            "name": {
+              "first": "Aditya",
+              "last": "Rao"
+            },
+            "date_of_birth": "1991-12-02",
+            "contact": {
+              "phone": "+91-92233-44556"
+            },
+            "gender_code": "M"
+          },
+          "credit_info": {
+            "credit_score": null,
+            "score_band": null,
+            "active_tradelines": 2,
+            "outstanding_balance": 280000,
+            "last_updated": "2026-06-02"
+          }
+        }
+      }
+    ],
+    "composite_score_0_100": 52.5,
+    "score_count": 1,
+    "total_accounts": 2,
+    "total_outstanding": 330000.0,
+    "total_enquiries_recent": 2,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0008",
+    "pan": "HIZPR0123O",
+    "name": "Kavya Reddy",
+    "dob": "1993-04-25",
+    "gender": "F",
+    "phone": "9334455667",
+    "match_confidence": "exact_pan",
+    "bureaus_present": [
+      "CreditScope",
+      "ScoreSecure"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "CreditScope",
+        "bureau_record_id": "creditscope_row_8",
+        "pan_raw": "HIZPR0123O",
+        "pan": "HIZPR0123O",
+        "pan_valid_format": true,
+        "name": "Kavya Reddy",
+        "dob": "1993-04-25",
+        "phone": "9334455667",
+        "gender": "F",
+        "score_raw": 722.0,
+        "score_scale_min": 300,
+        "score_scale_max": 900,
+        "score_normalized": 70.33,
+        "num_accounts": 1,
+        "total_outstanding": 60000.0,
+        "enquiries_recent": 1,
+        "report_date": "2026-06-01",
+        "raw_payload": {
+          "PAN": "HIZPR0123O",
+          "FullName": "Kavya Reddy",
+          "DOB": "25-04-1993",
+          "MobileNo": "9334455667",
+          "Gender": "F",
+          "Score": "722",
+          "NumActiveLoans": "1",
+          "TotalOutstandingINR": "60000",
+          "ReportDate": "01-06-2026",
+          "Enquiries90Days": "1"
+        }
+      },
+      {
+        "source_bureau": "ScoreSecure",
+        "bureau_record_id": "scoresecure_rec_5",
+        "pan_raw": "HIZPR0123O",
+        "pan": "HIZPR0123O",
+        "pan_valid_format": true,
+        "name": "Kavya Reddy",
+        "dob": "1993-04-25",
+        "phone": "9334455667",
+        "gender": "F",
+        "score_raw": 795,
+        "score_scale_min": 1,
+        "score_scale_max": 999,
+        "score_normalized": 79.56,
+        "num_accounts": 1,
+        "total_outstanding": 58000,
+        "enquiries_recent": null,
+        "report_date": "2026-06-02",
+        "raw_payload": {
+          "customer": {
+            "pan_number": "HIZPR0123O",
+            "name": {
+              "first": "Kavya",
+              "last": "Reddy"
+            },
+            "date_of_birth": "1993-04-25",
+            "contact": {
+              "phone": "+91-93344-55667"
+            },
+            "gender_code": "F"
+          },
+          "credit_info": {
+            "credit_score": 795,
+            "score_band": "GOOD",
+            "active_tradelines": 1,
+            "outstanding_balance": 58000,
+            "last_updated": "2026-06-02"
+          }
+        }
+      }
+    ],
+    "composite_score_0_100": 74.94,
+    "score_count": 2,
+    "total_accounts": 1,
+    "total_outstanding": 60000.0,
+    "total_enquiries_recent": 1,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0009",
+    "pan": "KLZPB2345R",
+    "name": "Nikhil Bansal",
+    "dob": null,
+    "gender": "M",
+    "phone": "9667788990",
+    "match_confidence": "single_source",
+    "bureaus_present": [
+      "ScoreSecure"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "ScoreSecure",
+        "bureau_record_id": "scoresecure_rec_6",
+        "pan_raw": "KLZPB2345R",
+        "pan": "KLZPB2345R",
+        "pan_valid_format": true,
+        "name": "Nikhil Bansal",
+        "dob": null,
+        "phone": "9667788990",
+        "gender": "M",
+        "score_raw": 640,
+        "score_scale_min": 1,
+        "score_scale_max": 999,
+        "score_normalized": 64.03,
+        "num_accounts": 5,
+        "total_outstanding": 690000,
+        "enquiries_recent": null,
+        "report_date": "2026-06-02",
+        "raw_payload": {
+          "customer": {
+            "pan_number": "KLZPB2345R",
+            "name": {
+              "first": "Nikhil",
+              "last": "Bansal"
+            },
+            "date_of_birth": null,
+            "contact": {
+              "phone": "+91-96677-88990"
+            },
+            "gender_code": "M"
+          },
+          "credit_info": {
+            "credit_score": 640,
+            "score_band": "FAIR",
+            "active_tradelines": 5,
+            "outstanding_balance": 690000,
+            "last_updated": "2026-06-02"
+          }
+        }
+      }
+    ],
+    "composite_score_0_100": 64.03,
+    "score_count": 1,
+    "total_accounts": 5,
+    "total_outstanding": 690000,
+    "total_enquiries_recent": null,
+    "missing_fields": [
+      "dob"
+    ],
+    "completeness_pct": 83.3,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0010",
+    "pan": "LMZPC6789S",
+    "name": "Pooja Chawla K",
+    "dob": "1994-08-27",
+    "gender": "F",
+    "phone": "9778899001",
+    "match_confidence": "single_source",
+    "bureaus_present": [
+      "ScoreSecure"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "ScoreSecure",
+        "bureau_record_id": "scoresecure_rec_7",
+        "pan_raw": "LMZPC6789S",
+        "pan": "LMZPC6789S",
+        "pan_valid_format": true,
+        "name": "Pooja Chawla K",
+        "dob": "1994-08-27",
+        "phone": "9778899001",
+        "gender": "F",
+        "score_raw": 880,
+        "score_scale_min": 1,
+        "score_scale_max": 999,
+        "score_normalized": 88.08,
+        "num_accounts": 1,
+        "total_outstanding": 21000,
+        "enquiries_recent": null,
+        "report_date": "2026-06-02",
+        "raw_payload": {
+          "customer": {
+            "pan_number": "LMZPC6789S",
+            "name": {
+              "first": "Pooja",
+              "last": "Chawla K"
+            },
+            "date_of_birth": "1994-08-27",
+            "contact": {
+              "phone": "+91-97788-99001"
+            },
+            "gender_code": "F"
+          },
+          "credit_info": {
+            "credit_score": 880,
+            "score_band": "EXCELLENT",
+            "active_tradelines": 1,
+            "outstanding_balance": 21000,
+            "last_updated": "2026-06-02"
+          }
+        }
+      }
+    ],
+    "composite_score_0_100": 88.08,
+    "score_count": 1,
+    "total_accounts": 1,
+    "total_outstanding": 21000,
+    "total_enquiries_recent": null,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0011",
+    "pan": "MNZPK0123T",
+    "name": "Rahul Kapoor",
+    "dob": "1986-02-14",
+    "gender": "M",
+    "phone": "9889900112",
+    "match_confidence": "single_source",
+    "bureaus_present": [
+      "ScoreSecure"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "ScoreSecure",
+        "bureau_record_id": "scoresecure_rec_8",
+        "pan_raw": "MNZPK0123T",
+        "pan": "MNZPK0123T",
+        "pan_valid_format": true,
+        "name": "Rahul Kapoor",
+        "dob": "1986-02-14",
+        "phone": "9889900112",
+        "gender": "M",
+        "score_raw": 700,
+        "score_scale_min": 1,
+        "score_scale_max": 999,
+        "score_normalized": 70.04,
+        "num_accounts": 3,
+        "total_outstanding": 150000,
+        "enquiries_recent": null,
+        "report_date": "2026-06-02",
+        "raw_payload": {
+          "customer": {
+            "pan_number": "MNZPK0123T",
+            "name": {
+              "first": "Rahul",
+              "last": "Kapoor"
+            },
+            "date_of_birth": "1986-02-14",
+            "contact": {
+              "phone": "+91-98899-00112"
+            },
+            "gender_code": "M"
+          },
+          "credit_info": {
+            "credit_score": 700,
+            "score_band": "GOOD",
+            "active_tradelines": 3,
+            "outstanding_balance": 150000,
+            "last_updated": "2026-06-02"
+          }
+        }
+      }
+    ],
+    "composite_score_0_100": 70.04,
+    "score_count": 1,
+    "total_accounts": 3,
+    "total_outstanding": 150000,
+    "total_enquiries_recent": null,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0012",
+    "pan": "IJZPJ4567P",
+    "name": "Vivek Joshi",
+    "dob": "1989-06-11",
+    "gender": "M",
+    "phone": "9445566778",
+    "match_confidence": "fuzzy_name_dob",
+    "bureaus_present": [
+      "CreditScope",
+      "NationalBureauX"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "NationalBureauX",
+        "bureau_record_id": "nbx_record_4",
+        "pan_raw": "ijzpj4567p",
+        "pan": "IJZPJ4567P",
+        "pan_valid_format": true,
+        "name": "Vivek Joshi",
+        "dob": "1989-06-11",
+        "phone": null,
+        "gender": null,
+        "score_raw": 650.0,
+        "score_scale_min": 280,
+        "score_scale_max": 850,
+        "score_normalized": 64.91,
+        "num_accounts": 2,
+        "total_outstanding": 208000.0,
+        "enquiries_recent": 1,
+        "report_date": null,
+        "raw_payload": {
+          "TaxID": "ijzpj4567p",
+          "Name": "Vivek Joshi",
+          "DateOfBirth": "06/11/1989",
+          "Telephone": null,
+          "RiskScore": "650",
+          "AccountsCount": "2",
+          "TotalDebt": "208000",
+          "InquiryCount6M": "1"
+        }
+      },
+      {
+        "source_bureau": "CreditScope",
+        "bureau_record_id": "creditscope_row_9",
+        "pan_raw": "IJZPJ999",
+        "pan": "IJZPJ999",
+        "pan_valid_format": false,
+        "name": "Vivek Joshi",
+        "dob": "1989-06-11",
+        "phone": "9445566778",
+        "gender": "M",
+        "score_raw": 680.0,
+        "score_scale_min": 300,
+        "score_scale_max": 900,
+        "score_normalized": 63.33,
+        "num_accounts": 2,
+        "total_outstanding": 210000.0,
+        "enquiries_recent": 0,
+        "report_date": "2026-06-01",
+        "raw_payload": {
+          "PAN": "IJZPJ999",
+          "FullName": "Vivek Joshi",
+          "DOB": "11-06-1989",
+          "MobileNo": "9445566778",
+          "Gender": "M",
+          "Score": "680",
+          "NumActiveLoans": "2",
+          "TotalOutstandingINR": "210000",
+          "ReportDate": "01-06-2026",
+          "Enquiries90Days": "0"
+        }
+      }
+    ],
+    "composite_score_0_100": 64.12,
+    "score_count": 2,
+    "total_accounts": 2,
+    "total_outstanding": 210000.0,
+    "total_enquiries_recent": 1,
+    "missing_fields": [],
+    "completeness_pct": 100.0,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0013",
+    "pan": "JKZPD8901Q",
+    "name": "Anjali Desai",
+    "dob": "1996-03-08",
+    "gender": null,
+    "phone": "9556677889",
+    "match_confidence": "single_source",
+    "bureaus_present": [
+      "NationalBureauX"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "NationalBureauX",
+        "bureau_record_id": "nbx_record_5",
+        "pan_raw": "jkzpd8901q",
+        "pan": "JKZPD8901Q",
+        "pan_valid_format": true,
+        "name": "Anjali Desai",
+        "dob": "1996-03-08",
+        "phone": "9556677889",
+        "gender": null,
+        "score_raw": 690.0,
+        "score_scale_min": 280,
+        "score_scale_max": 850,
+        "score_normalized": 71.93,
+        "num_accounts": 1,
+        "total_outstanding": 36000.0,
+        "enquiries_recent": 1,
+        "report_date": null,
+        "raw_payload": {
+          "TaxID": "jkzpd8901q",
+          "Name": "Anjali Desai",
+          "DateOfBirth": "03/08/1996",
+          "Telephone": "(91) 95566-77889",
+          "RiskScore": "690",
+          "AccountsCount": "1",
+          "TotalDebt": "36000",
+          "InquiryCount6M": "1"
+        }
+      }
+    ],
+    "composite_score_0_100": 71.93,
+    "score_count": 1,
+    "total_accounts": 1,
+    "total_outstanding": 36000.0,
+    "total_enquiries_recent": 1,
+    "missing_fields": [
+      "gender"
+    ],
+    "completeness_pct": 83.3,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0014",
+    "pan": "NOZPM4567U",
+    "name": "Divya Menon",
+    "dob": "1997-05-30",
+    "gender": null,
+    "phone": "9990011223",
+    "match_confidence": "single_source",
+    "bureaus_present": [
+      "NationalBureauX"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "NationalBureauX",
+        "bureau_record_id": "nbx_record_6",
+        "pan_raw": "nozpm4567u",
+        "pan": "NOZPM4567U",
+        "pan_valid_format": true,
+        "name": "Divya Menon",
+        "dob": "1997-05-30",
+        "phone": "9990011223",
+        "gender": null,
+        "score_raw": 705.0,
+        "score_scale_min": 280,
+        "score_scale_max": 850,
+        "score_normalized": 74.56,
+        "num_accounts": 2,
+        "total_outstanding": 92000.0,
+        "enquiries_recent": 1,
+        "report_date": null,
+        "raw_payload": {
+          "TaxID": "nozpm4567u",
+          "Name": "Divya Menon",
+          "DateOfBirth": "05/30/1997",
+          "Telephone": "(91) 99900-11223",
+          "RiskScore": "705",
+          "AccountsCount": "2",
+          "TotalDebt": "92000",
+          "InquiryCount6M": "1"
+        }
+      }
+    ],
+    "composite_score_0_100": 74.56,
+    "score_count": 1,
+    "total_accounts": 2,
+    "total_outstanding": 92000.0,
+    "total_enquiries_recent": 1,
+    "missing_fields": [
+      "gender"
+    ],
+    "completeness_pct": 83.3,
+    "field_conflicts": []
+  },
+  {
+    "applicant_id": "APP0015",
+    "pan": "OPZPP8901V",
+    "name": "Suresh Pillai",
+    "dob": "1984-12-05",
+    "gender": null,
+    "phone": "9001122334",
+    "match_confidence": "single_source",
+    "bureaus_present": [
+      "NationalBureauX"
+    ],
+    "bureau_records": [
+      {
+        "source_bureau": "NationalBureauX",
+        "bureau_record_id": "nbx_record_7",
+        "pan_raw": "opzpp8901v",
+        "pan": "OPZPP8901V",
+        "pan_valid_format": true,
+        "name": "Suresh Pillai",
+        "dob": "1984-12-05",
+        "phone": "9001122334",
+        "gender": null,
+        "score_raw": 520.0,
+        "score_scale_min": 280,
+        "score_scale_max": 850,
+        "score_normalized": 42.11,
+        "num_accounts": 5,
+        "total_outstanding": 610000.0,
+        "enquiries_recent": 6,
+        "report_date": null,
+        "raw_payload": {
+          "TaxID": "opzpp8901v",
+          "Name": "Suresh Pillai",
+          "DateOfBirth": "12/05/1984",
+          "Telephone": "(91) 90011-22334",
+          "RiskScore": "520",
+          "AccountsCount": "5",
+          "TotalDebt": "610000",
+          "InquiryCount6M": "6"
+        }
+      }
+    ],
+    "composite_score_0_100": 42.11,
+    "score_count": 1,
+    "total_accounts": 5,
+    "total_outstanding": 610000.0,
+    "total_enquiries_recent": 6,
+    "missing_fields": [
+      "gender"
+    ],
+    "completeness_pct": 83.3,
+    "field_conflicts": []
+  }
+]

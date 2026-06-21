@@ -1,0 +1,195 @@
+{
+  "bureau": "ScoreSecure",
+  "extract_date": "2026-06-02",
+  "records": [
+    {
+      "customer": {
+        "pan_number": "ABCPL1234F",
+        "name": {
+          "first": "Rohan",
+          "last": "Mehta"
+        },
+        "date_of_birth": "1990-05-12",
+        "contact": {
+          "phone": "+91-98765-43210"
+        },
+        "gender_code": "M"
+      },
+      "credit_info": {
+        "credit_score": 821,
+        "score_band": "EXCELLENT",
+        "active_tradelines": 2,
+        "outstanding_balance": 179500,
+        "last_updated": "2026-06-02"
+      }
+    },
+    {
+      "customer": {
+        "pan_number": "BFXPK5678H",
+        "name": {
+          "first": "Sneha",
+          "last": "Kulkarni"
+        },
+        "date_of_birth": "1988-11-23",
+        "contact": {
+          "phone": "+91-98234-56712"
+        },
+        "gender_code": "F"
+      },
+      "credit_info": {
+        "credit_score": 905,
+        "score_band": "EXCELLENT",
+        "active_tradelines": 1,
+        "outstanding_balance": 41000,
+        "last_updated": "2026-06-02"
+      }
+    },
+    {
+      "customer": {
+        "pan_number": "DEZPN3456K",
+        "name": {
+          "first": "Priya",
+          "last": "Nair"
+        },
+        "date_of_birth": "1992-07-30",
+        "contact": {
+          "phone": "+91-90000-11122"
+        },
+        "gender_code": "F"
+      },
+      "credit_info": {
+        "credit_score": 760,
+        "score_band": "GOOD",
+        "active_tradelines": 2,
+        "outstanding_balance": 99500,
+        "last_updated": "2026-06-02"
+      }
+    },
+    {
+      "customer": {
+        "pan_number": "FGZPI2345M",
+        "name": {
+          "first": "Meera",
+          "last": "Iyer"
+        },
+        "date_of_birth": "1998-09-18",
+        "contact": {
+          "phone": "+91-98711-22334"
+        },
+        "gender_code": "F"
+      },
+      "credit_info": {
+        "credit_score": 850,
+        "score_band": "EXCELLENT",
+        "active_tradelines": 1,
+        "outstanding_balance": 14200,
+        "last_updated": "2026-06-02"
+      }
+    },
+    {
+      "customer": {
+        "pan_number": "GHZPR6789N",
+        "name": {
+          "first": "Aditya",
+          "last": "Rao"
+        },
+        "date_of_birth": "1991-12-02",
+        "contact": {
+          "phone": "+91-92233-44556"
+        },
+        "gender_code": "M"
+      },
+      "credit_info": {
+        "credit_score": null,
+        "score_band": null,
+        "active_tradelines": 2,
+        "outstanding_balance": 280000,
+        "last_updated": "2026-06-02"
+      }
+    },
+    {
+      "customer": {
+        "pan_number": "HIZPR0123O",
+        "name": {
+          "first": "Kavya",
+          "last": "Reddy"
+        },
+        "date_of_birth": "1993-04-25",
+        "contact": {
+          "phone": "+91-93344-55667"
+        },
+        "gender_code": "F"
+      },
+      "credit_info": {
+        "credit_score": 795,
+        "score_band": "GOOD",
+        "active_tradelines": 1,
+        "outstanding_balance": 58000,
+        "last_updated": "2026-06-02"
+      }
+    },
+    {
+      "customer": {
+        "pan_number": "KLZPB2345R",
+        "name": {
+          "first": "Nikhil",
+          "last": "Bansal"
+        },
+        "date_of_birth": null,
+        "contact": {
+          "phone": "+91-96677-88990"
+        },
+        "gender_code": "M"
+      },
+      "credit_info": {
+        "credit_score": 640,
+        "score_band": "FAIR",
+        "active_tradelines": 5,
+        "outstanding_balance": 690000,
+        "last_updated": "2026-06-02"
+      }
+    },
+    {
+      "customer": {
+        "pan_number": "LMZPC6789S",
+        "name": {
+          "first": "Pooja",
+          "last": "Chawla K"
+        },
+        "date_of_birth": "1994-08-27",
+        "contact": {
+          "phone": "+91-97788-99001"
+        },
+        "gender_code": "F"
+      },
+      "credit_info": {
+        "credit_score": 880,
+        "score_band": "EXCELLENT",
+        "active_tradelines": 1,
+        "outstanding_balance": 21000,
+        "last_updated": "2026-06-02"
+      }
+    },
+    {
+      "customer": {
+        "pan_number": "MNZPK0123T",
+        "name": {
+          "first": "Rahul",
+          "last": "Kapoor"
+        },
+        "date_of_birth": "1986-02-14",
+        "contact": {
+          "phone": "+91-98899-00112"
+        },
+        "gender_code": "M"
+      },
+      "credit_info": {
+        "credit_score": 700,
+        "score_band": "GOOD",
+        "active_tradelines": 3,
+        "outstanding_balance": 150000,
+        "last_updated": "2026-06-02"
+      }
+    }
+  ]
+}

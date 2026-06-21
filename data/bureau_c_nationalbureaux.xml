@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BureauExtract>
+  <Source>NationalBureauX</Source>
+  <AsOfDate>06/02/2026</AsOfDate>
+  <Records>
+    <Record>
+      <TaxID>abcpl1234f</TaxID>
+      <Name>Rohan Mehta</Name>
+      <DateOfBirth>05/12/1990</DateOfBirth>
+      <Telephone>(91) 98765-43210</Telephone>
+      <RiskScore>715</RiskScore>
+      <AccountsCount>2</AccountsCount>
+      <TotalDebt>181000</TotalDebt>
+      <InquiryCount6M>1</InquiryCount6M>
+    </Record>
+    <Record>
+      <TaxID>cdzpv9012j</TaxID>
+      <Name>Arjun Verma</Name>
+      <DateOfBirth>02/15/1995</DateOfBirth>
+      <Telephone>(91) 99887-76655</Telephone>
+      <RiskScore>600</RiskScore>
+      <AccountsCount>3</AccountsCount>
+      <TotalDebt>505000</TotalDebt>
+      <InquiryCount6M>3</InquiryCount6M>
+    </Record>
+    <Record>
+      <TaxID>efzps7890l</TaxID>
+      <Name>Karan Singh</Name>
+      <DateOfBirth>01/09/1985</DateOfBirth>
+      <Telephone>(91) 91122-33445</Telephone>
+      <RiskScore>560</RiskScore>
+      <AccountsCount>4</AccountsCount>
+      <TotalDebt>715000</TotalDebt>
+      <InquiryCount6M>5</InquiryCount6M>
+    </Record>
+    <Record>
+      <TaxID>fgzpi2345m</TaxID>
+      <Name>Meera Iyer</Name>
+      <DateOfBirth>09/18/1998</DateOfBirth>
+      <Telephone>(91) 98711-22334</Telephone>
+      <RiskScore>740</RiskScore>
+      <AccountsCount>1</AccountsCount>
+      <TotalDebt>14000</TotalDebt>
+      <InquiryCount6M>0</InquiryCount6M>
+    </Record>
+    <Record>
+      <TaxID>ijzpj4567p</TaxID>
+      <Name>Vivek Joshi</Name>
+      <DateOfBirth>06/11/1989</DateOfBirth>
+      <Telephone></Telephone>
+      <RiskScore>650</RiskScore>
+      <AccountsCount>2</AccountsCount>
+      <TotalDebt>208000</TotalDebt>
+      <InquiryCount6M>1</InquiryCount6M>
+    </Record>
+    <Record>
+      <TaxID>jkzpd8901q</TaxID>
+      <Name>Anjali Desai</Name>
+      <DateOfBirth>03/08/1996</DateOfBirth>
+      <Telephone>(91) 95566-77889</Telephone>
+      <RiskScore>690</RiskScore>
+      <AccountsCount>1</AccountsCount>
+      <TotalDebt>36000</TotalDebt>
+      <InquiryCount6M>1</InquiryCount6M>
+    </Record>
+    <Record>
+      <TaxID>nozpm4567u</TaxID>
+      <Name>Divya Menon</Name>
+      <DateOfBirth>05/30/1997</DateOfBirth>
+      <Telephone>(91) 99900-11223</Telephone>
+      <RiskScore>705</RiskScore>
+      <AccountsCount>2</AccountsCount>
+      <TotalDebt>92000</TotalDebt>
+      <InquiryCount6M>1</InquiryCount6M>
+    </Record>
+    <Record>
+      <TaxID>opzpp8901v</TaxID>
+      <Name>Suresh Pillai</Name>
+      <DateOfBirth>12/05/1984</DateOfBirth>
+      <Telephone>(91) 90011-22334</Telephone>
+      <RiskScore>520</RiskScore>
+      <AccountsCount>5</AccountsCount>
+      <TotalDebt>610000</TotalDebt>
+      <InquiryCount6M>6</InquiryCount6M>
+    </Record>
+  </Records>
+</BureauExtract>
